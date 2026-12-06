@@ -1,0 +1,84 @@
+# Copies the app's price sheet (File 2) to this GitHub Pages site every
+# 15 minutes during market hours, so the app reads prices from here:
+#   https://helloamitkr.github.io/moneyenlight-app-site/prices/india.csv
+#   https://helloamitkr.github.io/moneyenlight-app-site/prices/us.csv
+#
+# Needs these repository variables (Settings → Secrets and variables →
+# Actions → Variables):
+#   PRICE_SHEET_ID   ID of "MoneyEnlight prices – app" (File 2)
+#   INDIA_GID        gid of its EQUITY_Nifty.csv tab
+#   US_GID           gid of its US.csv tab
+#
+# If a download fails or looks wrong, the old file is kept, so the app keeps
+# showing the last good prices.
+name: Update prices
+
+on:
+  # The Apps Script refreshes File 2 every 15 minutes in market hours; this
+  # copies it at :05, :20, :35 and :50, a few minutes after each refresh.
+  # Times are UTC, Mon–Fri:
+  #   India (NSE 9:15–15:30 IST)  → 03:00–10:59 UTC
+  #   US    (9:30–16:00 New York) → 14:00–21:59 UTC (covers summer & winter)
+  # GitHub may start scheduled runs a few minutes late; that's fine.
+  schedule:
+    - cron: "5,20,35,50 3-10 * * 1-5"
+    - cron: "5,20,35,50 14-21 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download prices from the sheet
+        env:
+          SHEET_ID: ${{ vars.PRICE_SHEET_ID }}
+          INDIA_GID: ${{ vars.INDIA_GID }}
+          US_GID: ${{ vars.US_GID }}
+        run: |
+          set -u
+          mkdir -p prices
+          fetch() {
+            local file="$1" gid="$2" min_rows="$3"
+            local url="https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=csv&gid=${gid}"
+            if ! curl -fsSL --max-time 60 "$url" -o "/tmp/$file"; then
+              echo "::warning::$file: download failed, keeping the old copy"
+              return
+            fi
+            # Must be the price table (not an error page) and not nearly empty.
+            if ! head -1 "/tmp/$file" | grep -q '^SYMBOL,'; then
+              echo "::warning::$file: not a price table, keeping the old copy"
+              return
+            fi
+            local rows
+            rows=$(wc -l < "/tmp/$file")
+            if [ "$rows" -lt "$min_rows" ]; then
+              echo "::warning::$file: only $rows rows, keeping the old copy"
+              return
+            fi
+            mv "/tmp/$file" "prices/$file"
+            echo "$file: $rows rows"
+          }
+          fetch india.csv "$INDIA_GID" 1000
+          fetch us.csv "$US_GID" 50
+
+      - name: Publish if prices changed
+        run: |
+          git config user.name "price-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prices
+          if git diff --cached --quiet; then
+            echo "No change"
+          else
+            git commit -m "Update prices"
+            git push
+          fi
