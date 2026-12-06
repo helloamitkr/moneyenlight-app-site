@@ -2,7 +2,7 @@
 #   https://helloamitkr.github.io/moneyenlight-app-site/prices/mf_nav.txt
 #   https://helloamitkr.github.io/moneyenlight-app-site/prices/mf_daily.json
 #   https://helloamitkr.github.io/moneyenlight-app-site/prices/mf_start_<year>.json
-# See scripts/update_funds.py for what each file holds. No settings needed.
+# See update_funds.py (repo root) for what each file holds. No settings needed.
 name: Update funds
 
 on:
@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download fund NAVs from AMFI
-        run: python3 scripts/update_funds.py
+        run: python3 update_funds.py
 
       - name: Publish if anything changed
         run: |
