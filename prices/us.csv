@@ -1,0 +1,241 @@
+SYMBOL,NAME OF COMPANY,CURRENT PRICE,52 WEEK LOW,52 WEEK HIGH
+AAPL,Apple Inc,$345.87,$243.42,$360.83
+MSFT,Microsoft Corp,$450.00,$349.20,$559.15
+GOOGL,Alphabet Inc Class A,$285.39,$262.73,$408.61
+NVDA,NVIDIA Corp,$138.81,$124.50,$243.37
+AMZN,Amazon.com Inc,$254.52,$196.00,$287.20
+META,Meta Platforms Inc,$625.70,$520.26,$779.82
+TSLA,Tesla Inc,$410.65,$297.38,$498.83
+JPM,JPMorgan Chase & Co.,$317.85,$279.10,$366.50
+V,Visa Inc,$430.97,$293.89,$436.76
+JNJ,Johnson & Johnson,$268.29,$199.91,$290.25
+WMT,Walmart Inc,$126.76,$102.15,$135.16
+MA,Mastercard Inc,$668.06,$464.52,$681.99
+PG,Procter & Gamble Co,$175.88,$137.62,$178.24
+XOM,Exxonmobil Holdings Corp,$162.30,$114.61,$188.50
+HD,Home Depot Inc,$356.79,$277.15,$397.63
+GOOG,Alphabet Inc Class C,$281.75,$260.69,$404.47
+AVGO,Broadcom Inc,$317.18,$278.00,$495.00
+LLY,Eli Lilly and Co,"$1,424.07",$850.51,"$1,475.25"
+UNH,UnitedHealth Group Inc,$362.16,$255.97,$461.62
+COST,Costco Wholesale Corp,"$1,105.04",$844.06,"$1,123.67"
+ORCL,Oracle Corp,$97.52,$96.66,$250.25
+ABBV,AbbVie Inc,$289.55,$190.75,$302.98
+NFLX,Netflix Inc,$57.98,$56.56,$108.95
+BAC,Bank of America Corp,$46.80,$46.12,$65.22
+KO,Coca-Cola Co,$95.72,$67.27,$100.56
+PEP,PepsiCo Inc,$138.17,$123.47,$171.48
+CVX,Chevron Corp,$212.31,$146.49,$236.48
+MRK,Merck & Co Inc,$144.56,$96.06,$156.92
+TMO,Thermo Fisher Scientific Inc,$705.92,$435.27,$727.56
+CSCO,Cisco Systems Inc,$109.46,$72.80,$130.37
+ACN,Accenture plc,$256.63,$118.15,$291.09
+MCD,McDonald's Corp,$284.64,$229.20,$341.75
+ABT,Abbott Laboratories,$103.81,$81.97,$129.64
+CRM,Salesforce Inc,$180.23,$146.32,$269.11
+ADBE,Adobe Inc,$218.60,$190.12,$362.71
+AMD,Advanced Micro Devices Inc,$451.14,$188.22,$658.52
+LIN,Linde plc,$528.92,$387.78,$548.20
+WFC,Wells Fargo & Co,$80.59,$72.78,$97.76
+PM,Philip Morris International Inc,$190.62,$146.65,$214.35
+DHR,Danaher Corp,$232.60,$160.93,$242.80
+TXN,Texas Instruments Inc,$282.19,$173.44,$334.03
+INTU,Intuit Inc,$276.65,$252.84,$681.20
+QCOM,Qualcomm Inc,$161.97,$121.99,$259.92
+IBM,International Business Machines Corp,$270.61,$199.19,$332.46
+GE,GE Aerospace,$336.82,$268.91,$388.84
+CAT,Caterpillar Inc,$586.44,$508.11,"$1,073.46"
+AMGN,Amgen Inc,$485.35,$312.39,$488.53
+NEE,NextEra Energy Inc,$87.44,$74.41,$98.75
+NOW,ServiceNow Inc,$84.46,$81.24,$175.00
+DIS,Walt Disney Co,$130.03,$92.19,$131.64
+PFE,Pfizer Inc,$28.86,$23.62,$31.44
+UNP,Union Pacific Corp,$302.24,$219.98,$315.99
+VZ,Verizon Communications Inc,$48.45,$38.68,$51.68
+T,AT&T Inc,$22.90,$19.89,$29.44
+CMCSA,Comcast Corp,$24.45,$20.48,$32.85
+ISRG,Intuitive Surgical Inc,$421.63,$328.57,$603.88
+SPGI,S&P Global Inc,$469.16,$360.94,$522.35
+GS,Goldman Sachs Group Inc,$819.50,$772.74,"$1,153.99"
+MS,Morgan Stanley,$169.90,$152.80,$232.25
+RTX,RTX Corp,$206.26,$168.94,$226.88
+HON,Honeywell International Inc,$232.74,$196.98,$260.15
+LOW,Lowe's Companies Inc,$239.53,$178.45,$293.06
+BKNG,Booking Holdings Inc,$150.50,$143.55,$220.81
+BLK,BlackRock Inc,"$1,144.70",$917.39,"$1,242.12"
+AXP,American Express Co,$309.04,$290.97,$387.49
+SYK,Stryker Corp,$316.29,$267.00,$389.33
+TJX,TJX Companies Inc,$138.83,$122.78,$170.00
+ETN,Eaton Corp plc,$342.78,$301.43,$478.00
+COP,ConocoPhillips,$137.33,$90.75,$154.28
+PGR,Progressive Corp,$229.16,$189.20,$241.02
+C,Citigroup Inc,$116.59,$102.01,$147.96
+SCHW,Charles Schwab Corp,$89.89,$83.96,$114.53
+BA,Boeing Co,$169.49,$155.56,$254.35
+BMY,Bristol-Myers Squibb Co,$64.88,$50.33,$68.64
+DE,Deere & Co,$670.16,$455.91,$721.22
+LMT,Lockheed Martin Corp,$627.11,$446.41,$692.00
+VRTX,Vertex Pharmaceuticals Inc,$547.34,$412.27,$571.75
+GILD,Gilead Sciences Inc,$174.92,$116.88,$179.68
+CB,Chubb Ltd,$377.29,$291.75,$384.26
+MMC,Marsh & McLennan Companies Inc,$6.10,$6.10,$6.10
+ADP,Automatic Data Processing Inc,$320.06,$188.16,$324.46
+FI,Fiserv Inc,,,
+BSX,Boston Scientific Corp,$44.97,$39.57,$100.90
+ADI,Analog Devices Inc,$350.09,$270.14,$445.91
+MU,Micron Technology Inc,$727.08,$221.69,"$1,255.00"
+LRCX,Lam Research Corp,$196.50,$153.60,$438.50
+AMAT,Applied Materials Inc,$321.60,$246.92,$739.67
+KLAC,KLA Corp,$145.65,$116.94,$307.37
+PANW,Palo Alto Networks Inc,$466.61,$139.57,$474.29
+SNPS,Synopsys Inc,$406.45,$362.55,$539.48
+CDNS,Cadence Design Systems Inc,$292.62,$262.75,$416.69
+MDLZ,Mondelez International Inc,$66.53,$51.20,$68.92
+SO,Southern Co,$95.82,$81.69,$99.58
+DUK,Duke Energy Corp,$132.17,$112.40,$134.49
+PLD,Prologis Inc,$128.37,$122.18,$153.35
+AMT,American Tower Corp,$187.78,$160.06,$202.50
+CCI,Crown Castle Inc,$85.90,$65.32,$95.07
+EQIX,Equinix Inc,"$1,014.52",$724.71,"$1,128.68"
+CME,CME Group Inc,$319.43,$218.31,$329.16
+ICE,Intercontinental Exchange Inc,$176.49,$121.79,$181.57
+MCO,Moody's Corp,$491.57,$402.28,$546.88
+SHW,Sherwin-Williams Co,$362.50,$289.86,$377.77
+CL,Colgate-Palmolive Co,$99.08,$75.96,$101.81
+MO,Altria Group Inc,$79.28,$54.70,$79.97
+TGT,Target Corp,$176.84,$90.85,$180.86
+SBUX,Starbucks Corp,$109.37,$81.97,$112.12
+NKE,Nike Inc,$34.74,$31.97,$69.14
+UPS,United Parcel Service Inc,$119.10,$91.56,$122.41
+FDX,FedEx Corp,$324.28,$214.20,$345.37
+MMM,3M Co,$192.04,$139.34,$196.90
+EMR,Emerson Electric Co,$166.98,$122.64,$172.29
+ITW,Illinois Tool Works Inc,$288.23,$242.05,$303.15
+PH,Parker-Hannifin Corp,$951.10,$815.01,"$1,099.94"
+GD,General Dynamics Corp,$377.11,$306.77,$400.00
+NOC,Northrop Grumman Corp,$586.80,$470.06,$774.00
+SLB,SLB,$48.43,$37.49,$60.46
+EOG,EOG Resources Inc,$149.91,$101.59,$165.93
+MPC,Marathon Petroleum Corp,$376.21,$161.93,$493.98
+PSX,Phillips 66,$251.83,$127.16,$299.39
+VLO,Valero Energy Corp,$356.38,$159.90,$461.52
+OXY,Occidental Petroleum Corp,$54.56,$38.80,$67.45
+KMI,Kinder Morgan Inc,$33.23,$26.24,$34.81
+WMB,Williams Companies Inc,$73.10,$58.09,$80.08
+OKE,ONEOK Inc,$92.16,$70.41,$99.85
+USB,U.S. Bancorp,$56.72,$50.32,$66.08
+PNC,PNC Financial Services Group Inc,$212.82,$196.32,$258.96
+TFC,Truist Financial Corp,$46.10,$43.13,$56.20
+COF,Capital One Financial Corp,$177.09,$174.24,$259.64
+AIG,American International Group Inc,$80.25,$71.25,$87.29
+MET,MetLife Inc,$99.53,$67.33,$106.72
+PRU,Prudential Financial Inc,$119.21,$91.89,$128.78
+AFL,Aflac Inc,$123.90,$105.76,$130.22
+ALL,Allstate Corp,$267.39,$191.13,$277.22
+TRV,Travelers Companies Inc,$407.72,$268.00,$412.64
+AON,Aon plc,$333.37,$266.33,$382.34
+AJG,Arthur J. Gallagher & Co,$290.77,$190.75,$296.00
+CVS,CVS Health Corp,$86.05,$69.51,$110.68
+CI,Cigna Group,$273.82,$257.85,$318.05
+ELV,Elevance Health Inc,$388.96,$274.84,$450.69
+HUM,Humana Inc,$429.61,$163.11,$462.87
+HCA,HCA Healthcare Inc,$470.63,$353.99,$556.52
+MCK,McKesson Corp,"$1,073.80",$723.68,"$1,121.50"
+COR,Cencora Inc,$358.81,$244.82,$376.92
+CAH,Cardinal Health Inc,$270.11,$180.45,$286.29
+BDX,Becton Dickinson and Co,$217.58,$140.11,$222.78
+EW,Edwards Lifesciences Corp,$107.67,$74.66,$108.94
+ZTS,Zoetis Inc,$81.50,$68.77,$132.49
+REGN,Regeneron Pharmaceuticals Inc,"$1,018.84",$591.52,"$1,022.69"
+MRNA,Moderna Inc,$253.34,$25.38,$280.80
+BIIB,Biogen Inc,$301.54,$160.36,$310.84
+IQV,IQVIA Holdings Inc,$265.18,$154.50,$284.50
+A,Agilent Technologies Inc,$184.37,$108.35,$188.99
+DXCM,DexCom Inc,$72.52,$56.72,$92.59
+IDXX,IDEXX Laboratories Inc,$721.02,$500.61,$734.13
+RMD,ResMed Inc,$239.68,$180.27,$277.67
+PYPL,PayPal Holdings Inc,$57.51,$38.46,$62.94
+INTC,Intel Corp,$58.51,$34.95,$142.35
+NXPI,NXP Semiconductors NV,$268.60,$184.68,$339.95
+MRVL,Marvell Technology Inc,$151.91,$70.69,$329.88
+ON,ON Semiconductor Corp,$66.39,$53.10,$134.92
+MCHP,Microchip Technology Inc,$62.50,$53.42,$105.91
+FTNT,Fortinet Inc,$178.25,$73.55,$197.13
+CRWD,CrowdStrike Holdings Inc,$267.31,$85.68,$286.99
+ADSK,Autodesk Inc,$241.85,$185.50,$309.22
+ROP,Roper Technologies Inc,$492.57,$305.96,$507.24
+FICO,Fair Isaac Corp,$653.46,$586.05,"$1,858.91"
+MSI,Motorola Solutions Inc,$566.97,$359.36,$574.52
+APH,Amphenol Corp,$79.33,$59.01,$89.93
+TEL,TE Connectivity plc,$216.61,$190.27,$252.56
+GLW,Corning Inc,$112.93,$83.95,$271.78
+HPQ,HP Inc,$31.50,$17.56,$36.23
+HPE,Hewlett Packard Enterprise Co,$46.22,$19.84,$73.56
+DELL,Dell Technologies Inc,$355.17,$110.22,$595.51
+STX,Seagate Technology Holdings plc,$543.12,$269.12,"$1,145.00"
+WDC,Western Digital Corp,$315.64,$162.00,$799.87
+NTAP,NetApp Inc,$172.42,$93.69,$240.87
+CSX,CSX Corp,$52.36,$34.78,$53.60
+NSC,Norfolk Southern Corp,$338.91,$277.80,$358.60
+DAL,Delta Air Lines Inc,$83.38,$55.28,$95.68
+UAL,United Airlines Holdings Inc,$106.96,$84.64,$138.77
+LUV,Southwest Airlines Co,$47.23,$35.31,$55.11
+MAR,Marriott International Inc,$423.03,$282.03,$433.30
+HLT,Hilton Worldwide Holdings Inc,$369.84,$267.19,$381.34
+RCL,Royal Caribbean Cruises Ltd,$329.62,$222.22,$356.39
+CCL,Carnival Corp,$29.02,$21.45,$34.03
+CMG,Chipotle Mexican Grill Inc,$38.65,$27.31,$41.42
+YUM,Yum! Brands Inc,$168.60,$134.26,$170.24
+DRI,Darden Restaurants Inc,$243.13,$176.17,$246.83
+ORLY,O'Reilly Automotive Inc,$91.07,$82.59,$102.11
+AZO,AutoZone Inc,"$3,145.99","$2,730.65","$3,887.03"
+ROST,Ross Stores Inc,$205.03,$175.64,$257.00
+DG,Dollar General Corp,$138.17,$99.57,$158.23
+DLTR,Dollar Tree Inc,$152.82,$85.88,$156.99
+KR,Kroger Co,$70.30,$54.15,$76.58
+SYY,Sysco Corp,$83.38,$68.19,$91.85
+GIS,General Mills Inc,$33.51,$31.18,$49.59
+KHC,Kraft Heinz Co,$25.54,$21.04,$28.09
+HSY,Hershey Co,$178.56,$156.16,$239.48
+KMB,Kimberly-Clark Corp,$109.77,$92.42,$116.82
+EL,Estee Lauder Companies Inc,$114.03,$66.22,$121.64
+CLX,Clorox Co,$112.71,$79.12,$128.90
+ADM,Archer-Daniels-Midland Co,$66.02,$57.17,$88.75
+CTVA,Corteva Inc,$8.17,$7.82,$14.62
+APD,Air Products and Chemicals Inc,$318.48,$229.11,$325.29
+ECL,Ecolab Inc,$313.33,$243.15,$318.93
+DD,DuPont de Nemours Inc,$160.72,$118.65,$162.60
+DOW,Dow Inc,$29.44,$22.52,$42.74
+NUE,Nucor Corp,$274.16,$155.00,$287.70
+FCX,Freeport-McMoRan Inc,$54.06,$43.93,$80.24
+NEM,Newmont Corp,$114.43,$88.75,$135.29
+VMC,Vulcan Materials Co,$292.15,$237.03,$331.09
+MLM,Martin Marietta Materials Inc,$555.99,$464.92,$710.97
+F,Ford Motor Co,$11.98,$11.05,$17.78
+GM,General Motors Co,$84.39,$70.43,$93.70
+PCAR,PACCAR Inc,$113.69,$100.07,$139.24
+VOO,Vanguard S&P 500 ETF,$669.37,$578.46,$718.47
+IVV,iShares Core S&P 500 ETF,$731.42,$632.14,$785.03
+SPY,State Street SPDR S&P 500 ETF,$728.08,$629.28,$781.62
+VTI,Vanguard Morningstar Total Stock Market ETF,$359.90,$310.40,$385.12
+QQQ,Invesco QQQ Trust Series I,$654.41,$555.60,$762.86
+VEA,Vanguard FTSE Developed Markets ETF,$67.93,$61.68,$74.04
+VUG,Vanguard Morningstar Growth ETF,$80.46,$69.63,$93.00
+VTV,Vanguard Morningstar Value ETF,$225.45,$188.87,$231.07
+IEFA,iShares Core MSCI EAFE ETF,$94.52,$86.79,$101.44
+BND,Vanguard Total Bond Market ETF,$70.91,$69.65,$75.23
+VXUS,Vanguard Total International Stock ETF,$80.53,$74.30,$88.62
+IEMG,iShares Core MSCI Emerging Markets ETF,$72.00,$64.68,$86.49
+AGG,iShares Core U.S. Aggregate Bond ETF,$95.58,$93.84,$101.46
+VGT,Vanguard Information Technology ETF,$105.30,$83.09,$130.66
+SCHD,Schwab US Dividend Equity ETF,$35.71,$27.21,$36.38
+IJH,iShares Core S&P Mid-Cap ETF,$73.74,$65.37,$78.71
+GLD,SPDR Gold Shares,$346.91,$313.96,$514.17
+IWF,iShares Russell 1000 Growth ETF,$110.02,$101.27,$129.80
+VWO,Vanguard FTSE Emerging Markets ETF,$54.24,$50.50,$61.54
+VIG,Vanguard Dividend Appreciation ETF,$245.41,$210.01,$253.75
+XLK,State Street Technology Select Sector SPDR ETF,$160.81,$126.68,$203.25
+QQQM,Invesco NASDAQ 100 ETF,$269.52,$228.75,$314.12
+IWM,iShares Russell 2000 ETF,$275.80,$238.69,$305.18
+XLF,State Street Financial Select Sector SPDR ETF,$56.45,$47.67,$59.20
+TLT,iShares 20+ Year Treasury Bond ETF,$80.51,$76.43,$90.86
