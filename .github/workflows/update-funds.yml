@@ -1,0 +1,44 @@
+# Daily mutual fund data from AMFI (official) for the MoneyEnlight app:
+#   https://helloamitkr.github.io/moneyenlight-app-site/prices/mf_nav.txt
+#   https://helloamitkr.github.io/moneyenlight-app-site/prices/mf_daily.json
+#   https://helloamitkr.github.io/moneyenlight-app-site/prices/mf_start_<year>.json
+# See scripts/update_funds.py for what each file holds. No settings needed.
+name: Update funds
+
+on:
+  # AMFI publishes the day's NAVs by about 11 pm IST. Runs at 23:30 IST and
+  # again at 07:00 IST in case AMFI was late. Times are UTC.
+  schedule:
+    - cron: "0 18 * * *"
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download fund NAVs from AMFI
+        run: python3 scripts/update_funds.py
+
+      - name: Publish if anything changed
+        run: |
+          git config user.name "price-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prices
+          if git diff --cached --quiet; then
+            echo "No change"
+          else
+            git commit -m "Update fund NAVs"
+            git pull --rebase
+            git push
+          fi
