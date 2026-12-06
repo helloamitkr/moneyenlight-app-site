@@ -80,5 +80,6 @@ jobs:
             echo "No change"
           else
             git commit -m "Update prices"
+            git pull --rebase
             git push
           fi
