@@ -4383,10 +4383,10 @@ Open Ended Schemes(Equity Schemes - Large & Mid Cap Fund)
  
 Axis Mutual Fund
  
-145110;INF846K01J46;-;Axis Large & Mid Cap Fund;Direct Plan;Growth Option;40.80;10-Dec-2026
-145109;INF846K01J53;INF846K01J61;Axis Large & Mid Cap Fund;Direct Plan;IDCW Option;27.37;10-Dec-2026
-145112;INF846K01J79;-;Axis Large & Mid Cap Fund;Regular Plan;Growth Option;36.48;10-Dec-2026
-145111;INF846K01J87;INF846K01J95;Axis Large & Mid Cap Fund;Regular Plan;IDCW Option;21.28;10-Dec-2026
+145110;INF846K01J46;-;Axis Large & Mid Cap Fund;Direct Plan;Growth Option;41.01;11-Dec-2026
+145109;INF846K01J53;INF846K01J61;Axis Large & Mid Cap Fund;Direct Plan;IDCW Option;27.52;11-Dec-2026
+145112;INF846K01J79;-;Axis Large & Mid Cap Fund;Regular Plan;Growth Option;36.67;11-Dec-2026
+145111;INF846K01J87;INF846K01J95;Axis Large & Mid Cap Fund;Regular Plan;IDCW Option;21.39;11-Dec-2026
  
 Bajaj Finserv Mutual Fund
  
@@ -5731,10 +5731,10 @@ Axis Mutual Fund
 149846;INF846K012G7;INF846K013G5;Axis Multi Factor Passive FoF;Direct Plan;IDCW Option;15.6943;11-Dec-2026
 149844;INF846K014G3;-;Axis Multi Factor Passive FoF;Regular Plan;Growth Option;15.4450;11-Dec-2026
 149845;INF846K015G0;INF846K016G8;Axis Multi Factor Passive FoF;Regular Plan;IDCW Option;15.4459;11-Dec-2026
-153960;INF846KA1366;-;Axis Multi-Asset Omni FoF;Direct Plan;Growth Option;10.9346;10-Dec-2026
-153961;INF846KA1374;INF846KA1382;Axis Multi-Asset Omni FoF;Direct Plan;IDCW Option;10.9346;10-Dec-2026
-153963;INF846KA1333;-;Axis Multi-Asset Omni FoF;Regular Plan;Growth Option;10.8090;10-Dec-2026
-153962;INF846KA1341;INF846KA1358;Axis Multi-Asset Omni FoF;Regular Plan;IDCW Option;10.8090;10-Dec-2026
+153960;INF846KA1366;-;Axis Multi-Asset Omni FoF;Direct Plan;Growth Option;10.9544;11-Dec-2026
+153961;INF846KA1374;INF846KA1382;Axis Multi-Asset Omni FoF;Direct Plan;IDCW Option;10.9544;11-Dec-2026
+153963;INF846KA1333;-;Axis Multi-Asset Omni FoF;Regular Plan;Growth Option;10.8283;11-Dec-2026
+153962;INF846KA1341;INF846KA1358;Axis Multi-Asset Omni FoF;Regular Plan;IDCW Option;10.8283;11-Dec-2026
 150618;INF846K019J6;INF846K010K3;Axis Silver Fund of Fund;Regular Plan;IDCW Option;25.4307;11-Dec-2026
 150617;INF846K018J8;-;Axis Silver Fund of Fund;Regular Plan;Growth Option;25.4316;11-Dec-2026
 150616;INF846K016J2;INF846K017J0;Axis Silver Fund of Fund;Direct Plan;IDCW Option;25.9910;11-Dec-2026
@@ -11703,10 +11703,10 @@ Bandhan Mutual Fund
  
 Baroda BNP Paribas Mutual Fund
  
-150285;INF251K01QT5;-;Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;Growth Option;15.8911;10-Dec-2026
-150287;INF251K01QU3;INF251K01QV1;Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;IDCW Option;15.8911;10-Dec-2026
-150286;INF251K01QR9;INF251K01QS7;Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;IDCW Option;14.9807;10-Dec-2026
-150284;INF251K01QQ1;-;Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;Growth Option;14.9807;10-Dec-2026
+150285;INF251K01QT5;-;Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;Growth Option;15.9671;11-Dec-2026
+150287;INF251K01QU3;INF251K01QV1;Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;IDCW Option;15.9671;11-Dec-2026
+150286;INF251K01QR9;INF251K01QS7;Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;IDCW Option;15.0520;11-Dec-2026
+150284;INF251K01QQ1;-;Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;Growth Option;15.0520;11-Dec-2026
  
 DSP Mutual Fund
  
