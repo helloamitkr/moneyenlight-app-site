@@ -3316,10 +3316,10 @@ Kotak Mahindra Mutual Fund
 152911;INF174KA1TH7;INF174KA1TI5;Kotak MNC Fund;Direct Plan;IDCW Option;12.874;11-Dec-2026
 152913;INF174KA1TJ3;-;Kotak MNC Fund;Regular Plan;Growth;12.49;11-Dec-2026
 152912;INF174KA1TK1;INF174KA1TL9;Kotak MNC Fund;Regular Plan;IDCW Option;12.49;11-Dec-2026
-147727;INF174KA1EZ1;-;Kotak Pioneer Fund;Direct Plan;Growth;39.921;10-Dec-2026
-147724;INF174KA1EW8;-;Kotak Pioneer Fund;Regular Plan;Growth;35.794;10-Dec-2026
-147728;INF174KA1EU2;INF174KA1EV0;Kotak Pioneer Fund;Regular Plan;Reinvestment of Income Distribution cum capital withdrawal option;35.81;10-Dec-2026
-147725;INF174KA1EX6;INF174KA1EY4;Kotak Pioneer Fund;Direct Plan;Reinvestment of Income Distribution cum capital withdrawal option;39.916;10-Dec-2026
+147727;INF174KA1EZ1;-;Kotak Pioneer Fund;Direct Plan;Growth;40.058;11-Dec-2026
+147724;INF174KA1EW8;-;Kotak Pioneer Fund;Regular Plan;Growth;35.916;11-Dec-2026
+147728;INF174KA1EU2;INF174KA1EV0;Kotak Pioneer Fund;Regular Plan;Reinvestment of Income Distribution cum capital withdrawal option;35.932;11-Dec-2026
+147725;INF174KA1EX6;INF174KA1EY4;Kotak Pioneer Fund;Direct Plan;Reinvestment of Income Distribution cum capital withdrawal option;40.053;11-Dec-2026
 151881;INF174KA1OL0;-;Kotak Quant Fund;Direct Plan;Growth;15.149;11-Dec-2026
 151880;INF174KA1OM8;INF174KA1ON6;Kotak Quant Fund;Direct Plan;IDCW;15.149;11-Dec-2026
 151878;INF174KA1OI6;-;Kotak Quant Fund;Regular Plan;Growth;14.933;11-Dec-2026
@@ -3916,10 +3916,10 @@ Baroda BNP Paribas Mutual Fund
  
 DSP Mutual Fund
  
-148595;INF740KA1PP3;-;DSP Value Fund;Direct Plan;Growth;25.7740;10-Dec-2026
-148596;INF740KA1PQ1;INF740KA1PR9;DSP Value Fund;Direct Plan;IDCW;19.5220;10-Dec-2026
-148594;INF740KA1PM0;-;DSP Value Fund;Regular Plan;Growth;24.5930;10-Dec-2026
-148597;INF740KA1PN8;INF740KA1PO6;DSP Value Fund;Regular Plan;IDCW;17.1890;10-Dec-2026
+148595;INF740KA1PP3;-;DSP Value Fund;Direct Plan;Growth;25.9440;11-Dec-2026
+148596;INF740KA1PQ1;INF740KA1PR9;DSP Value Fund;Direct Plan;IDCW;19.6510;11-Dec-2026
+148594;INF740KA1PM0;-;DSP Value Fund;Regular Plan;Growth;24.7540;11-Dec-2026
+148597;INF740KA1PN8;INF740KA1PO6;DSP Value Fund;Regular Plan;IDCW;17.3010;11-Dec-2026
  
 Franklin Templeton Mutual Fund
  
@@ -4229,10 +4229,10 @@ Canara Robeco Mutual Fund
  
 Helios Mutual Fund
  
-152135;INF0R8701046;-;Helios Flexi Cap Fund;Direct Plan;Growth;17.32;11-Dec-2026
-152138;INF0R8701053;INF0R8701061;Helios Flexi Cap Fund;Direct Plan;IDCW;17.32;11-Dec-2026
-152136;INF0R8701012;-;Helios Flexi Cap Fund;Regular Plan;Growth;16.59;11-Dec-2026
-152137;INF0R8701020;INF0R8701038;Helios Flexi Cap Fund;Regular Plan;IDCW;16.59;11-Dec-2026
+152135;INF0R8701046;-;Helios Flexi Cap Fund;Direct Plan;Growth;17.33;14-Dec-2026
+152138;INF0R8701053;INF0R8701061;Helios Flexi Cap Fund;Direct Plan;IDCW;17.33;14-Dec-2026
+152136;INF0R8701012;-;Helios Flexi Cap Fund;Regular Plan;Growth;16.60;14-Dec-2026
+152137;INF0R8701020;INF0R8701038;Helios Flexi Cap Fund;Regular Plan;IDCW;16.60;14-Dec-2026
  
 HSBC Mutual Fund
  
@@ -4416,10 +4416,10 @@ HDFC Mutual Fund
  
 Helios Mutual Fund
  
-152941;INF0R8701269;-;Helios Large & Mid Cap Fund;Direct Plan;Growth;12.35;11-Dec-2026
-152942;INF0R8701277;INF0R8701285;Helios Large & Mid Cap Fund;Direct Plan;IDCW;12.36;11-Dec-2026
-152943;INF0R8701236;-;Helios Large & Mid Cap Fund;Regular Plan;Growth;11.94;11-Dec-2026
-152944;INF0R8701244;INF0R8701251;Helios Large & Mid Cap Fund;Regular Plan;IDCW;11.94;11-Dec-2026
+152941;INF0R8701269;-;Helios Large & Mid Cap Fund;Direct Plan;Growth;12.36;14-Dec-2026
+152942;INF0R8701277;INF0R8701285;Helios Large & Mid Cap Fund;Direct Plan;IDCW;12.36;14-Dec-2026
+152943;INF0R8701236;-;Helios Large & Mid Cap Fund;Regular Plan;Growth;11.94;14-Dec-2026
+152944;INF0R8701244;INF0R8701251;Helios Large & Mid Cap Fund;Regular Plan;IDCW;11.94;14-Dec-2026
  
 HSBC Mutual Fund
  
@@ -4592,10 +4592,10 @@ Canara Robeco Mutual Fund
  
 Helios Mutual Fund
  
-153326;INF0R8701327;-;Helios Mid Cap Fund;Direct Plan;Growth;14.71;11-Dec-2026
-153324;INF0R8701335;INF0R8701343;Helios Mid Cap Fund;Direct Plan;IDCW;14.71;11-Dec-2026
-153327;INF0R8701293;-;Helios Mid Cap Fund;Regular Plan;Growth;14.33;11-Dec-2026
-153325;INF0R8701301;INF0R8701319;Helios Mid Cap Fund;Regular Plan;IDCW;14.34;11-Dec-2026
+153326;INF0R8701327;-;Helios Mid Cap Fund;Direct Plan;Growth;14.74;14-Dec-2026
+153324;INF0R8701335;INF0R8701343;Helios Mid Cap Fund;Direct Plan;IDCW;14.74;14-Dec-2026
+153327;INF0R8701293;-;Helios Mid Cap Fund;Regular Plan;Growth;14.36;14-Dec-2026
+153325;INF0R8701301;INF0R8701319;Helios Mid Cap Fund;Regular Plan;IDCW;14.36;14-Dec-2026
  
 HSBC Mutual Fund
  
@@ -4818,10 +4818,10 @@ Groww Mutual Fund
  
 Helios Mutual Fund
  
-152679;INF0R8701202;-;Helios Financial Services Fund;Direct Plan;Growth;12.73;11-Dec-2026
-152680;INF0R8701210;INF0R8701228;Helios Financial Services Fund;Direct Plan;IDCW;12.73;11-Dec-2026
-152682;INF0R8701178;-;Helios Financial Services Fund;Regular Plan;Growth;12.25;11-Dec-2026
-152681;INF0R8701186;INF0R8701194;Helios Financial Services Fund;Regular Plan;IDCW;12.25;11-Dec-2026
+152679;INF0R8701202;-;Helios Financial Services Fund;Direct Plan;Growth;12.76;14-Dec-2026
+152680;INF0R8701210;INF0R8701228;Helios Financial Services Fund;Direct Plan;IDCW;12.76;14-Dec-2026
+152682;INF0R8701178;-;Helios Financial Services Fund;Regular Plan;Growth;12.27;14-Dec-2026
+152681;INF0R8701186;INF0R8701194;Helios Financial Services Fund;Regular Plan;IDCW;12.27;14-Dec-2026
  
 HSBC Mutual Fund
  
@@ -4900,10 +4900,10 @@ Canara Robeco Mutual Fund
  
 Carnelian Mutual Fund
  
-154787;INF30CN01095;-;Carnelian Small Cap Fund;Direct Plan;Growth;10.147;11-Dec-2026
-154788;INF30CN01103;INF30CN01111;Carnelian Small Cap Fund;Direct Plan;Payout and Reinvest;10.147;11-Dec-2026
-154785;INF30CN01129;-;Carnelian Small Cap Fund;Regular Plan;Growth;10.133;11-Dec-2026
-154786;INF30CN01137;INF30CN01145;Carnelian Small Cap Fund;Regular Plan;Payout and Reinvest;10.133;11-Dec-2026
+154787;INF30CN01095;-;Carnelian Small Cap Fund;Direct Plan;Growth;10.189;14-Dec-2026
+154788;INF30CN01103;INF30CN01111;Carnelian Small Cap Fund;Direct Plan;Payout and Reinvest;10.189;14-Dec-2026
+154785;INF30CN01129;-;Carnelian Small Cap Fund;Regular Plan;Growth;10.174;14-Dec-2026
+154786;INF30CN01137;INF30CN01145;Carnelian Small Cap Fund;Regular Plan;Payout and Reinvest;10.174;14-Dec-2026
  
 Groww Mutual Fund
  
@@ -4914,10 +4914,10 @@ Groww Mutual Fund
  
 Helios Mutual Fund
  
-153912;INF0R8701384;-;Helios Small Cap Fund;Direct Plan;Growth;11.96;11-Dec-2026
-153910;INF0R8701392;INF0R8701400;Helios Small Cap Fund;Direct Plan;IDCW;11.96;11-Dec-2026
-153909;INF0R8701350;-;Helios Small Cap Fund;Regular Plan;Growth;11.77;11-Dec-2026
-153911;INF0R8701368;INF0R8701376;Helios Small Cap Fund;Regular Plan;IDCW;11.77;11-Dec-2026
+153912;INF0R8701384;-;Helios Small Cap Fund;Direct Plan;Growth;11.98;14-Dec-2026
+153910;INF0R8701392;INF0R8701400;Helios Small Cap Fund;Direct Plan;IDCW;11.98;14-Dec-2026
+153909;INF0R8701350;-;Helios Small Cap Fund;Regular Plan;Growth;11.78;14-Dec-2026
+153911;INF0R8701368;INF0R8701376;Helios Small Cap Fund;Regular Plan;IDCW;11.78;14-Dec-2026
  
 HSBC Mutual Fund
  
@@ -7146,10 +7146,10 @@ Groww Mutual Fund
  
 Helios Mutual Fund
  
-154257;INF0R8701442;-;Helios Arbitrage Fund;Direct Plan;Growth;10.42;11-Dec-2026
-154259;INF0R8701459;INF0R8701467;Helios Arbitrage Fund;Direct Plan;IDCW;10.42;11-Dec-2026
-154258;INF0R8701418;-;Helios Arbitrage Fund;Regular Plan;Growth;10.37;11-Dec-2026
-154260;INF0R8701426;INF0R8701434;Helios Arbitrage Fund;Regular Plan;IDCW;10.37;11-Dec-2026
+154257;INF0R8701442;-;Helios Arbitrage Fund;Direct Plan;Growth;10.45;14-Dec-2026
+154259;INF0R8701459;INF0R8701467;Helios Arbitrage Fund;Direct Plan;IDCW;10.45;14-Dec-2026
+154258;INF0R8701418;-;Helios Arbitrage Fund;Regular Plan;Growth;10.39;14-Dec-2026
+154260;INF0R8701426;INF0R8701434;Helios Arbitrage Fund;Regular Plan;IDCW;10.39;14-Dec-2026
  
 HSBC Mutual Fund
  
@@ -7285,12 +7285,12 @@ Canara Robeco Mutual Fund
  
 Helios Mutual Fund
  
-154734;INF0R8701491;INF0R8701509;Helios Balanced Advantage Fund;Direct Plan;Monthly IDCW;10.92;11-Dec-2026
-154735;INF0R8701475;INF0R8701483;Helios Balanced Advantage Fund;Regular Plan;Monthly IDCW;11.03;11-Dec-2026
-152509;INF0R8701145;-;Helios Balanced Advantage Fund;Direct Plan;Growth;12.84;11-Dec-2026
-152511;INF0R8701152;INF0R8701160;Helios Balanced Advantage Fund;Direct Plan;IDCW;12.76;11-Dec-2026
-152512;INF0R8701111;-;Helios Balanced Advantage Fund;Regular Plan;Growth;12.31;11-Dec-2026
-152510;INF0R8701129;INF0R8701137;Helios Balanced Advantage Fund;Regular Plan;IDCW;12.24;11-Dec-2026
+154734;INF0R8701491;INF0R8701509;Helios Balanced Advantage Fund;Direct Plan;Monthly IDCW;10.94;14-Dec-2026
+154735;INF0R8701475;INF0R8701483;Helios Balanced Advantage Fund;Regular Plan;Monthly IDCW;11.04;14-Dec-2026
+152509;INF0R8701145;-;Helios Balanced Advantage Fund;Direct Plan;Growth;12.87;14-Dec-2026
+152511;INF0R8701152;INF0R8701160;Helios Balanced Advantage Fund;Direct Plan;IDCW;12.78;14-Dec-2026
+152512;INF0R8701111;-;Helios Balanced Advantage Fund;Regular Plan;Growth;12.33;14-Dec-2026
+152510;INF0R8701129;INF0R8701137;Helios Balanced Advantage Fund;Regular Plan;IDCW;12.26;14-Dec-2026
  
 HSBC Mutual Fund
  
@@ -8946,11 +8946,11 @@ Canara Robeco Mutual Fund
  
 Carnelian Mutual Fund
  
-154784;-;INF30CN01046;Carnelian Liquid Fund;Direct Plan;Daily IDCW Reinvest;1000;13-Dec-2026
-154782;INF30CN01038;-;Carnelian Liquid Fund;Direct Plan;Growth;1008.3174;13-Dec-2026
-154783;-;INF30CN01053;Carnelian Liquid Fund;Direct Plan;Weekly IDCW Reinvest;1000.5935;13-Dec-2026
-154781;-;INF30CN01079;Carnelian Liquid Fund;Regular Plan;Daily IDCW Reinvest;1000;13-Dec-2026
-154780;INF30CN01061;-;Carnelian Liquid Fund;Regular Plan;Growth;1008.2088;13-Dec-2026
+154784;-;INF30CN01046;Carnelian Liquid Fund;Direct Plan;Daily IDCW Reinvest;1000;14-Dec-2026
+154782;INF30CN01038;-;Carnelian Liquid Fund;Direct Plan;Growth;1008.4727;14-Dec-2026
+154783;-;INF30CN01053;Carnelian Liquid Fund;Direct Plan;Weekly IDCW Reinvest;1000.7475;14-Dec-2026
+154781;-;INF30CN01079;Carnelian Liquid Fund;Regular Plan;Daily IDCW Reinvest;1000;14-Dec-2026
+154780;INF30CN01061;-;Carnelian Liquid Fund;Regular Plan;Growth;1008.363;14-Dec-2026
  
 DSP Mutual Fund
  
@@ -9721,10 +9721,10 @@ Groww Mutual Fund
  
 Helios Mutual Fund
  
-152151;INF0R8701087;-;Helios Overnight Fund;Direct Plan;Daily IDCW;1000.0000;13-Dec-2026
-152152;INF0R8701079;-;Helios Overnight Fund;Direct Plan;Growth;1197.2393;13-Dec-2026
-152154;INF0R8701103;-;Helios Overnight Fund;Regular Plan;Daily IDCW;1000.0000;13-Dec-2026
-152153;INF0R8701095;-;Helios Overnight Fund;Regular Plan;Growth;1195.3876;13-Dec-2026
+152151;INF0R8701087;-;Helios Overnight Fund;Direct Plan;Daily IDCW;1000.0000;14-Dec-2026
+152152;INF0R8701079;-;Helios Overnight Fund;Direct Plan;Growth;1197.4206;14-Dec-2026
+152154;INF0R8701103;-;Helios Overnight Fund;Regular Plan;Daily IDCW;1000.0000;14-Dec-2026
+152153;INF0R8701095;-;Helios Overnight Fund;Regular Plan;Growth;1195.5670;14-Dec-2026
  
 HSBC Mutual Fund
  
@@ -9773,8 +9773,8 @@ JM Financial Mutual Fund
  
 Lakshya Mutual Fund
  
-154736;INF2ZPR01014;-;LAKSHYA OVERNIGHT FUND;Direct Plan;GROWTH;1012.5088;13-Dec-2026
-154737;INF2ZPR01022;-;LAKSHYA OVERNIGHT FUND;Regular Plan;GROWTH;1012.2436;13-Dec-2026
+154736;INF2ZPR01014;-;LAKSHYA OVERNIGHT FUND;Direct Plan;GROWTH;1012.6614;14-Dec-2026
+154737;INF2ZPR01022;-;LAKSHYA OVERNIGHT FUND;Regular Plan;GROWTH;1012.3929;14-Dec-2026
  
 Mirae Asset Mutual Fund
  
@@ -9789,9 +9789,9 @@ Mirae Asset Mutual Fund
  
 Monarch Mutual Fund
  
-154705;INF2ZSC01085;INF2ZSC01069;Monarch Overnight Fund;Direct Plan;Monthly IDCW;1002.7699;13-Dec-2026
-154706;INF2ZSC01028;-;Monarch Overnight Fund;Direct Plan;Growth;1014.1457;13-Dec-2026
-154711;INF2ZSC01010;-;Monarch Overnight Fund;Regular Plan;Growth;1013.9884;13-Dec-2026
+154705;INF2ZSC01085;INF2ZSC01069;Monarch Overnight Fund;Direct Plan;Monthly IDCW;1002.9240;14-Dec-2026
+154706;INF2ZSC01028;-;Monarch Overnight Fund;Direct Plan;Growth;1014.3016;14-Dec-2026
+154711;INF2ZSC01010;-;Monarch Overnight Fund;Regular Plan;Growth;1014.1426;14-Dec-2026
 154710;-;INF2ZSC01036;Monarch Overnight Fund;Regular Plan;Daily IDCW;1000.0000;27-Oct-2026
  
 NJ Mutual Fund
@@ -11673,14 +11673,14 @@ Open Ended Schemes(Other Scheme - FoF Overseas)
  
 Aditya Birla Sun Life Mutual Fund
  
-132141;INF084M01EC8;INF084M01ED6;Aditya Birla Sun Life Global Emerging Opportunities Fund;Direct Plan;IDCW;25.3621;10-Dec-2026
-132140;INF084M01EB0;-;Aditya Birla Sun Life Global Emerging Opportunities Fund;Direct Plan;GROWTH;28.6756;10-Dec-2026
-132139;INF084M01AU8;INF084M01AV6;Aditya Birla Sun Life Global Emerging Opportunities Fund;Regular Plan;IDCW Re-investment;27.1919;10-Dec-2026
-132138;INF084M01AT0;-;Aditya Birla Sun Life Global Emerging Opportunities Fund;Regular Plan;GROWTH;27.1874;10-Dec-2026
-132009;INF084M01EH7;-;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Direct Plan;GROWTH;42.1335;10-Dec-2026
-132005;INF084M01AZ7;-;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Regular Plan;GROWTH;39.2855;10-Dec-2026
-132010;INF084M01EI5;INF084M01EJ3;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;;;42.1551;10-Dec-2026
-132003;INF084M01BA8;INF084M01BB6;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Regular Plan;IDCW Re-investment;39.3099;10-Dec-2026
+132141;INF084M01EC8;INF084M01ED6;Aditya Birla Sun Life Global Emerging Opportunities Fund;Direct Plan;IDCW;25.3803;11-Dec-2026
+132140;INF084M01EB0;-;Aditya Birla Sun Life Global Emerging Opportunities Fund;Direct Plan;GROWTH;28.6962;11-Dec-2026
+132139;INF084M01AU8;INF084M01AV6;Aditya Birla Sun Life Global Emerging Opportunities Fund;Regular Plan;IDCW Re-investment;27.2110;11-Dec-2026
+132138;INF084M01AT0;-;Aditya Birla Sun Life Global Emerging Opportunities Fund;Regular Plan;GROWTH;27.2065;11-Dec-2026
+132009;INF084M01EH7;-;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Direct Plan;GROWTH;42.3943;11-Dec-2026
+132005;INF084M01AZ7;-;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Regular Plan;GROWTH;39.5280;11-Dec-2026
+132010;INF084M01EI5;INF084M01EJ3;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;;;42.4160;11-Dec-2026
+132003;INF084M01BA8;INF084M01BB6;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Regular Plan;IDCW Re-investment;39.5525;11-Dec-2026
 152140;INF209KB16W7;-;Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF;Direct Plan;GROWTH;12.5652;11-Dec-2026
 152139;INF209KB17W5;INF209KB18W3;Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF;Direct Plan;IDCW;12.5652;11-Dec-2026
 152142;INF209KB13W4;-;Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF;Regular Plan;GROWTH;12.5474;11-Dec-2026
@@ -11714,10 +11714,10 @@ DSP Mutual Fund
 112126;INF740K01284;-;DSP Global Clean Energy Overseas Equity Omni FoF;Regular Plan;Growth;23.9269;11-Dec-2026
 112127;INF740K01292;INF740K01300;DSP Global Clean Energy Overseas Equity Omni FoF;Regular Plan;IDCW;16.6366;11-Dec-2026
 119275;INF740K01PC5;-;DSP Global Clean Energy Overseas Equity Omni FoF;Direct Plan;Growth;25.3889;11-Dec-2026
-149816;INF740KA1QP1;-;DSP Global Innovation Overseas Equity Omni FoF;Direct Plan;Growth;19.6606;10-Dec-2026
-149815;INF740KA1QQ9;INF740KA1QR7;DSP Global Innovation Overseas Equity Omni FoF;Direct Plan;IDCW;19.6606;10-Dec-2026
-149817;INF740KA1QM8;-;DSP Global Innovation Overseas Equity Omni FoF;Regular Plan;Growth;18.8222;10-Dec-2026
-149814;INF740KA1QN6;INF740KA1QO4;DSP Global Innovation Overseas Equity Omni FoF;Regular Plan;IDCW;18.8222;10-Dec-2026
+149816;INF740KA1QP1;-;DSP Global Innovation Overseas Equity Omni FoF;Direct Plan;Growth;19.8277;11-Dec-2026
+149815;INF740KA1QQ9;INF740KA1QR7;DSP Global Innovation Overseas Equity Omni FoF;Direct Plan;IDCW;19.8277;11-Dec-2026
+149817;INF740KA1QM8;-;DSP Global Innovation Overseas Equity Omni FoF;Regular Plan;Growth;18.9817;11-Dec-2026
+149814;INF740KA1QN6;INF740KA1QO4;DSP Global Innovation Overseas Equity Omni FoF;Regular Plan;IDCW;18.9817;11-Dec-2026
 152528;INF740KA1UJ6;-;DSP US Specific Debt Passive FoF;Direct Plan;Growth;12.1527;11-Dec-2026
 152529;INF740KA1UK4;INF740KA1UL2;DSP US Specific Debt Passive FoF;Direct Plan;IDCW;12.1527;11-Dec-2026
 152527;INF740KA1UG2;-;DSP US Specific Debt Passive FoF;Regular Plan;Growth;12.1361;11-Dec-2026
@@ -11759,8 +11759,8 @@ Franklin Templeton Mutual Fund
  
 HDFC Mutual Fund
  
-149180;INF179KC1BO4;-;HDFC Developed World Overseas Equity Passive FOF;;;20.073;10-Dec-2026
-149181;INF179KC1BP1;-;HDFC Developed World Overseas Equity Passive FOF;;;19.602;10-Dec-2026
+149180;INF179KC1BO4;-;HDFC Developed World Overseas Equity Passive FOF;;;19.721;11-Dec-2026
+149181;INF179KC1BP1;-;HDFC Developed World Overseas Equity Passive FOF;;;19.258;11-Dec-2026
  
 ICICI Prudential Mutual Fund
  
@@ -11830,10 +11830,10 @@ SBI Mutual Fund
  
 Sundaram Mutual Fund
  
-119602;INF903J01OB6;-;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;GROWTH;44.4689;10-Dec-2026
-119601;INF903J01NZ7;INF903J01OA8;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);34.6956;10-Dec-2026
-106370;INF903J01EX1;-;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;GROWTH;40.0858;10-Dec-2026
-106369;INF903J01EY9;INF903J01EZ6;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);30.1256;10-Dec-2026
+119602;INF903J01OB6;-;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;GROWTH;44.5099;11-Dec-2026
+119601;INF903J01NZ7;INF903J01OA8;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);34.7276;11-Dec-2026
+106370;INF903J01EX1;-;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;GROWTH;40.1217;11-Dec-2026
+106369;INF903J01EY9;INF903J01EZ6;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);30.1527;11-Dec-2026
  
 Open Ended Schemes(Other Scheme - Gold ETF)
  
@@ -11859,7 +11859,7 @@ Kotak Mahindra Mutual Fund
  
 LIC Mutual Fund
  
-151961;INF767K01SM1;-;LIC MF Gold Exchange Traded Fund;;;113.9447;11-Dec-2026
+151961;INF767K01SM1;-;LIC MF Gold Exchange Traded Fund;;;112.6963;14-Dec-2026
  
 Motilal Oswal Mutual Fund
  
@@ -13291,10 +13291,10 @@ Kotak Mahindra Mutual Fund
 106442;INF174K01DX9;INF174K01DW1;Kotak Global Emerging Market Overseas Equity Active FOF;Regular Plan;Payout of Income Distribution cum capital withdrawal option;31.637;11-Dec-2026
 119778;INF174K01LX2;INF174K01LY0;Kotak Global Emerging Market Overseas Equity Active FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;34.733;11-Dec-2026
 106441;INF174K01DV3;-;Kotak Global Emerging Market Overseas Equity Active FOF;Regular Plan;Growth;31.635;11-Dec-2026
-149058;INF174KA1HE9;INF174KA1HF6;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;IDCW Option;12.5065;10-Dec-2026
-149056;INF174KA1HD1;-;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;Growth;12.5061;10-Dec-2026
-149060;INF174KA1HH2;INF174KA1HI0;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;IDCW Option;13.3172;10-Dec-2026
-149059;INF174KA1HG4;-;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;Growth;13.3193;10-Dec-2026
+149058;INF174KA1HE9;INF174KA1HF6;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;IDCW Option;12.5189;11-Dec-2026
+149056;INF174KA1HD1;-;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;Growth;12.5186;11-Dec-2026
+149060;INF174KA1HH2;INF174KA1HI0;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;IDCW Option;13.3309;11-Dec-2026
+149059;INF174KA1HG4;-;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;Growth;13.333;11-Dec-2026
 148646;INF174KA1FO2;-;Kotak International REIT Overseas Equity Active FOF;Direct Plan;Growth;10.7762;11-Dec-2026
 148649;INF174KA1FN4;INF174KA1FP9;Kotak International REIT Overseas Equity Active FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;10.776;11-Dec-2026
 148645;INF174KA1FL8;-;Kotak International REIT Overseas Equity Active FOF;Regular Plan;Growth;10.228;11-Dec-2026
