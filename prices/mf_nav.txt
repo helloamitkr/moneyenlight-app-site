@@ -1400,21 +1400,6 @@ SBI Mutual Fund
 101206;INF200K01LQ9;-;SBI OVERNIGHT FUND;Regular Plan;Growth;4481.1942;15-Dec-2026
 103140;INF200K01LO4;INF200K01LP1;SBI OVERNIGHT FUND;Regular Plan;IDCW;1433.0702;15-Dec-2026
  
-Sundaram Mutual Fund
- 
-146964;INF903JA1HJ9;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.0300;13-Sep-2024
-146956;INF903JA1HL5;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1067.4522;13-Sep-2024
-146963;INF903JA1HG5;-;Sundaram Overnight Fund;Direct Plan;GROWTH;1484.2408;15-Dec-2026
-146962;INF903JA1HH3;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1019.2982;15-Dec-2026
-146957;-;INF903JA1HM3;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1019.2982;15-Dec-2026
-146955;INF903JA1HK7;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1049.5696;13-Sep-2024
-146953;INF903JA1HC4;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.0300;13-Sep-2024
-146958;INF903JA1HE0;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1068.8381;13-Sep-2024
-146959;INF903JA1GZ7;-;Sundaram Overnight Fund;Regular Plan;GROWTH;1473.0906;15-Dec-2026
-146960;INF903JA1HA8;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1013.7931;15-Dec-2026
-146961;-;INF903JA1HF7;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1013.7931;15-Dec-2026
-146954;INF903JA1HD2;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1048.3636;13-Sep-2024
- 
 Tata Mutual Fund
  
 146978;-;INF277K019T3;Tata Overnight Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1000.0003;15-Dec-2026
@@ -3256,10 +3241,10 @@ Kotak Mahindra Mutual Fund
 152911;INF174KA1TH7;INF174KA1TI5;Kotak MNC Fund;Direct Plan;IDCW Option;12.918;15-Dec-2026
 152913;INF174KA1TJ3;-;Kotak MNC Fund;Regular Plan;Growth;12.531;15-Dec-2026
 152912;INF174KA1TK1;INF174KA1TL9;Kotak MNC Fund;Regular Plan;IDCW Option;12.531;15-Dec-2026
-147727;INF174KA1EZ1;-;Kotak Pioneer Fund;Direct Plan;Growth;40.104;14-Dec-2026
-147724;INF174KA1EW8;-;Kotak Pioneer Fund;Regular Plan;Growth;35.953;14-Dec-2026
-147728;INF174KA1EU2;INF174KA1EV0;Kotak Pioneer Fund;Regular Plan;Reinvestment of Income Distribution cum capital withdrawal option;35.969;14-Dec-2026
-147725;INF174KA1EX6;INF174KA1EY4;Kotak Pioneer Fund;Direct Plan;Reinvestment of Income Distribution cum capital withdrawal option;40.099;14-Dec-2026
+147727;INF174KA1EZ1;-;Kotak Pioneer Fund;Direct Plan;Growth;40.115;15-Dec-2026
+147724;INF174KA1EW8;-;Kotak Pioneer Fund;Regular Plan;Growth;35.961;15-Dec-2026
+147728;INF174KA1EU2;INF174KA1EV0;Kotak Pioneer Fund;Regular Plan;Reinvestment of Income Distribution cum capital withdrawal option;35.978;15-Dec-2026
+147725;INF174KA1EX6;INF174KA1EY4;Kotak Pioneer Fund;Direct Plan;Reinvestment of Income Distribution cum capital withdrawal option;40.11;15-Dec-2026
 151881;INF174KA1OL0;-;Kotak Quant Fund;Direct Plan;Growth;15.22;15-Dec-2026
 151880;INF174KA1OM8;INF174KA1ON6;Kotak Quant Fund;Direct Plan;IDCW;15.22;15-Dec-2026
 151878;INF174KA1OI6;-;Kotak Quant Fund;Regular Plan;Growth;15.002;15-Dec-2026
@@ -3527,12 +3512,6 @@ Sundaram Mutual Fund
 153667;INF903JA1LY0;-;Sundaram Multi-Factor Fund;Regular Plan;GROWTH;9.9927;15-Dec-2026
 153671;INF903JA1LX2;-;Sundaram Multi-Factor Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);9.9927;15-Dec-2026
 153668;-;INF903JA1LW4;Sundaram Multi-Factor Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);9.9927;15-Dec-2026
-144835;INF903JA1FA2;-;Sundaram Services Fund;Direct Plan;GROWTH;41.4828;15-Dec-2026
-144836;INF903JA1FB0;-;Sundaram Services Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);24.7062;15-Dec-2026
-144837;-;INF903JA1FC8;Sundaram Services Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);24.7062;15-Dec-2026
-144838;INF903JA1EX7;-;Sundaram Services Fund;Regular Plan;GROWTH;37.7168;15-Dec-2026
-144839;INF903JA1EY5;-;Sundaram Services Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);22.4208;15-Dec-2026
-144834;-;INF903JA1EZ2;Sundaram Services Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);22.4208;15-Dec-2026
  
 Tata Mutual Fund
  
@@ -5199,6 +5178,13 @@ Samco Mutual Fund
 149449;INF0K1H01016;-;Samco Flexi Cap Fund;Regular Plan;Growth;9.17;15-Dec-2026
 152586;INF0K1H01180;-;Samco Special Opportunities Fund;Direct Plan;Growth;9.27;15-Dec-2026
 152587;INF0K1H01172;-;Samco Special Opportunities Fund;Regular Plan;Growth;8.91;15-Dec-2026
+ 
+Sundaram Mutual Fund
+ 
+144835;INF903JA1FA2;-;Sundaram Services Fund;Direct Plan;GROWTH;41.4828;15-Dec-2026
+144836;INF903JA1FB0;INF903JA1FC8;Sundaram Services Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);24.7062;15-Dec-2026
+144838;INF903JA1EX7;-;Sundaram Services Fund;Regular Plan;GROWTH;37.7168;15-Dec-2026
+144839;INF903JA1EY5;INF903JA1EZ2;Sundaram Services Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);22.4208;15-Dec-2026
  
 UTI Mutual Fund
  
@@ -9822,6 +9808,19 @@ Shriram Mutual Fund
 154399;INF680P01505;-;Shriram Overnight Fund;Regular Plan;Growth;1285.9413;15-Dec-2026
 154402;INF680P01620;INF680P01646;Shriram Overnight Fund;Regular Plan;Monthly IDCW;1000.0023;15-Dec-2026
  
+Sundaram Mutual Fund
+ 
+146964;INF903JA1HJ9;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.0300;13-Sep-2024
+146956;INF903JA1HL5;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1067.4522;13-Sep-2024
+146963;INF903JA1HG5;-;Sundaram Overnight Fund;Direct Plan;GROWTH;1484.2408;15-Dec-2026
+146962;INF903JA1HH3;INF903JA1HM3;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1019.2982;15-Dec-2026
+146955;INF903JA1HK7;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1049.5696;13-Sep-2024
+146953;INF903JA1HC4;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.0300;13-Sep-2024
+146958;INF903JA1HE0;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1068.8381;13-Sep-2024
+146959;INF903JA1GZ7;-;Sundaram Overnight Fund;Regular Plan;GROWTH;1473.0906;15-Dec-2026
+146960;INF903JA1HA8;INF903JA1HF7;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1013.7931;15-Dec-2026
+146954;INF903JA1HD2;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1048.3636;13-Sep-2024
+ 
 Zerodha CASE Mutual Fund
  
 153436;INF0R8F01075;-;Zerodha CASE Overnight Fund;Direct Plan;Growth Option;10.9298;15-Dec-2026
@@ -11842,10 +11841,10 @@ SBI Mutual Fund
  
 Sundaram Mutual Fund
  
-119602;INF903J01OB6;-;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;GROWTH;43.9229;14-Dec-2026
-119601;INF903J01NZ7;INF903J01OA8;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);34.2696;14-Dec-2026
-106370;INF903J01EX1;-;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;GROWTH;39.5895;14-Dec-2026
-106369;INF903J01EY9;INF903J01EZ6;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);29.7527;14-Dec-2026
+119602;INF903J01OB6;-;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;GROWTH;43.3720;15-Dec-2026
+119601;INF903J01NZ7;INF903J01OA8;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);33.8398;15-Dec-2026
+106370;INF903J01EX1;-;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;GROWTH;39.0920;15-Dec-2026
+106369;INF903J01EY9;INF903J01EZ6;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);29.3788;15-Dec-2026
  
 Open Ended Schemes(Other Scheme - Gold ETF)
  
@@ -13303,10 +13302,10 @@ Kotak Mahindra Mutual Fund
 106442;INF174K01DX9;INF174K01DW1;Kotak Global Emerging Market Overseas Equity Active FOF;Regular Plan;Payout of Income Distribution cum capital withdrawal option;30.949;15-Dec-2026
 119778;INF174K01LX2;INF174K01LY0;Kotak Global Emerging Market Overseas Equity Active FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;33.98;15-Dec-2026
 106441;INF174K01DV3;-;Kotak Global Emerging Market Overseas Equity Active FOF;Regular Plan;Growth;30.947;15-Dec-2026
-149058;INF174KA1HE9;INF174KA1HF6;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;IDCW Option;12.3848;14-Dec-2026
-149056;INF174KA1HD1;-;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;Growth;12.3844;14-Dec-2026
-149060;INF174KA1HH2;INF174KA1HI0;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;IDCW Option;13.1892;14-Dec-2026
-149059;INF174KA1HG4;-;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;Growth;13.1912;14-Dec-2026
+149058;INF174KA1HE9;INF174KA1HF6;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;IDCW Option;12.244;15-Dec-2026
+149056;INF174KA1HD1;-;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;Growth;12.2436;15-Dec-2026
+149060;INF174KA1HH2;INF174KA1HI0;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;IDCW Option;13.0397;15-Dec-2026
+149059;INF174KA1HG4;-;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;Growth;13.0417;15-Dec-2026
 148646;INF174KA1FO2;-;Kotak International REIT Overseas Equity Active FOF;Direct Plan;Growth;10.824;15-Dec-2026
 148649;INF174KA1FN4;INF174KA1FP9;Kotak International REIT Overseas Equity Active FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;10.8238;15-Dec-2026
 148645;INF174KA1FL8;-;Kotak International REIT Overseas Equity Active FOF;Regular Plan;Growth;10.2724;15-Dec-2026
