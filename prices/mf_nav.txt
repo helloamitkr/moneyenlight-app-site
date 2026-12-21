@@ -11506,10 +11506,10 @@ ICICI Prudential Mutual Fund
 120686;INF109K01U76;INF109K01U84;ICICI Prudential Gold ETF FOF;Direct Plan;IDCW;39.6409;18-Dec-2026
 115833;INF109K01TK8;-;ICICI Prudential Gold ETF FOF;Regular Plan;Growth;38.1046;18-Dec-2026
 115834;INF109K01TM4;INF109K01TL6;ICICI Prudential Gold ETF FOF;Regular Plan;IDCW;38.1053;18-Dec-2026
-120313;INF109K01W82;-;ICICI Prudential Income plus Arbitrage Omni FOF;Direct Plan;Growth;72.1522;18-Dec-2026
-120314;INF109K01W66;INF109K01W74;ICICI Prudential Income plus Arbitrage Omni FOF;Direct Plan;IDCW;55.7944;18-Dec-2026
-102139;INF109K01811;-;ICICI Prudential Income plus Arbitrage Omni FOF;Regular Plan;Growth;67.0013;18-Dec-2026
-102140;INF109K01EB9;INF109K01829;ICICI Prudential Income plus Arbitrage Omni FOF - Dividend Option;Regular Plan;IDCW;51.4128;18-Dec-2026
+120313;INF109K01W82;-;ICICI Prudential Income plus Arbitrage Omni FOF;Direct Plan;Growth;72.8509;18-Dec-2026
+120314;INF109K01W66;INF109K01W74;ICICI Prudential Income plus Arbitrage Omni FOF;Direct Plan;IDCW;56.3347;18-Dec-2026
+102139;INF109K01811;-;ICICI Prudential Income plus Arbitrage Omni FOF;Regular Plan;Growth;67.6502;18-Dec-2026
+102140;INF109K01EB9;INF109K01829;ICICI Prudential Income plus Arbitrage Omni FOF - Dividend Option;Regular Plan;IDCW;51.9106;18-Dec-2026
 120243;INF109K01W33;INF109K01W41;ICICI Prudential Multi Sector Passive FOF;Direct Plan;IDCW;147.5543;18-Dec-2026
 120242;INF109K01W58;-;ICICI Prudential Multi Sector Passive FOF;Direct Plan;Growth;187.3828;18-Dec-2026
 102133;INF109K01795;-;ICICI Prudential Multi Sector Passive FOF;Regular Plan;Growth;178.5322;18-Dec-2026
@@ -11718,10 +11718,10 @@ Bandhan Mutual Fund
  
 Baroda BNP Paribas Mutual Fund
  
-150285;INF251K01QT5;-;Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;Growth Option;15.6641;17-Dec-2026
-150287;INF251K01QU3;INF251K01QV1;Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;IDCW Option;15.6641;17-Dec-2026
-150286;INF251K01QR9;INF251K01QS7;Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;IDCW Option;14.7640;17-Dec-2026
-150284;INF251K01QQ1;-;Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;Growth Option;14.7640;17-Dec-2026
+150285;INF251K01QT5;-;Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;Growth Option;15.7791;18-Dec-2026
+150287;INF251K01QU3;INF251K01QV1;Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;IDCW Option;15.7791;18-Dec-2026
+150286;INF251K01QR9;INF251K01QS7;Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;IDCW Option;14.8720;18-Dec-2026
+150284;INF251K01QQ1;-;Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;Growth Option;14.8720;18-Dec-2026
  
 DSP Mutual Fund
  
